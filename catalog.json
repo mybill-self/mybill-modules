@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T14:40:04+00:00",
+  "generated_at": "2026-12-27T16:59:44+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -584,18 +584,18 @@
       "slug": "site_eu",
       "kind": "domain_providers",
       "name": "Site.eu",
-      "description": "Site.eu, a European registrar with more than 1,200 extensions. Orders are paid from your Site.eu wallet. Every order is priced first and refused if the name is premium or the term does not match.",
-      "version": "1.0.1",
+      "description": "Site.eu, a European registrar with more than 1,200 extensions. Orders are paid from your Site.eu wallet. Every order is priced first and refused if the name is premium or the term does not match. The API cannot change the transfer lock or WHOIS privacy of an existing domain, so do that in the Site.eu dashboard.",
+      "version": "1.0.2",
       "website": "https://site.eu",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/site_eu-1.0.1.zip",
-      "sha256": "0f3454d1fc8399a7eef2947afaa9529bc308dc4e1b7d71d123059633bc3e1c3c",
-      "size": 8446,
-      "content": "277b97bb5620e66f1ce86321247909eca4115e486444dbe134299f4cedd478eb",
-      "code": "bb4dab3b5450211c63c64899ab311c3cf617b2fca24f2c36d0685358fda1f70e",
-      "path": "domain-registrars/site_eu-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/site_eu-1.0.2.zip",
+      "sha256": "48168912a6a4b51b720dd1ee898a3d146214d4390b4238d01185516327e0c00a",
+      "size": 8773,
+      "content": "f66dfd713a7ae2703948070a5011ced985f9182af0fdf77d808828e84984efc2",
+      "code": "84d3c503d0a20f339fba2b153d6fd6912447886947ea5729848f984db2f8a71c",
+      "path": "domain-registrars/site_eu-1.0.2.zip"
     },
     {
       "slug": "subreg",
