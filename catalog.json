@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T17:46:21+00:00",
+  "generated_at": "2026-12-27T17:59:36+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -482,18 +482,18 @@
       "slug": "regery",
       "kind": "domain_providers",
       "name": "Regery",
-      "description": "Ukrainian registrar with reseller API. Availability, register, transfer, renew, nameservers, WHOIS proxy and sync. Regery gives API access on request.",
-      "version": "1.0.0",
+      "description": "Ukrainian registrar with reseller API. Availability, register, transfer, renew, nameservers, DNS records, WHOIS proxy and sync. Regery gives API access on request. Its API has no EPP code or transfer lock, so use the Regery control panel for those.",
+      "version": "1.0.1",
       "website": "https://regery.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/regery-1.0.0.zip",
-      "sha256": "ee278651fac34ba1f5641711ddd4fb02d7106ad86602270e024d047ec6c57f8a",
-      "size": 11299,
-      "content": "1083f72418a3c82ad8f70e0a729c7470de0dbce7c01039de40974a09967e7109",
-      "code": "0ac7c79f1b7352d02049e814d94246e47ac6c260ecfb6445bc0b440f2f097dbc",
-      "path": "domain-registrars/regery-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/regery-1.0.1.zip",
+      "sha256": "d806420fcd2c1c71ee36d331930102667e8082aea596c5791bc1a949273dc95d",
+      "size": 13122,
+      "content": "8c9ee4d65e3e7adcf990cf0d70b1c3a8c3d3c806fcb691df5de7c074938f01eb",
+      "code": "647550d0c7ffa506589b76fc074be94ce99c4815d3f527f79d40cf80d5a77eea",
+      "path": "domain-registrars/regery-1.0.1.zip"
     },
     {
       "slug": "resellerba",

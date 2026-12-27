@@ -82,7 +82,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [OVHcloud](domain-registrars/ovh.md) | 1.0.0 | [ZIP](domain-registrars/ovh-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-ovh) |
 | [PlanetHoster](domain-registrars/planethoster.md) | 1.0.0 | [ZIP](domain-registrars/planethoster-1.0.0.zip?raw=true) |  |
 | [Realtime Register](domain-registrars/realtimeregister.md) | 1.0.0 | [ZIP](domain-registrars/realtimeregister-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-realtimeregister) |
-| [Regery](domain-registrars/regery.md) | 1.0.0 | [ZIP](domain-registrars/regery-1.0.0.zip?raw=true) |  |
+| [Regery](domain-registrars/regery.md) | 1.0.1 | [ZIP](domain-registrars/regery-1.0.1.zip?raw=true) |  |
 | [Reseller.ba](domain-registrars/resellerba.md) | 1.0.0 | [ZIP](domain-registrars/resellerba-1.0.0.zip?raw=true) |  |
 | [Reseller.id (ResellerID)](domain-registrars/resellerid.md) | 1.0.0 | [ZIP](domain-registrars/resellerid-1.0.0.zip?raw=true) |  |
 | [Sav](domain-registrars/sav.md) | 1.0.2 | [ZIP](domain-registrars/sav-1.0.2.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-sav) |
