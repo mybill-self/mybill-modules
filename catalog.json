@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T14:14:23+00:00",
+  "generated_at": "2026-12-27T14:29:43+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -602,17 +602,17 @@
       "kind": "domain_providers",
       "name": "Subreg / Regtons / Registar-domena",
       "description": "One module for the three brands of the Subreg platform: subreg.cz, regtons.com and registar-domena.com. Availability, register, transfer, renew, nameservers, registrar lock, WHOIS proxy, EPP codes, DNS records, sync and price import.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://subreg.cz",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/subreg-1.0.1.zip",
-      "sha256": "e5562473686cfbc42c4a83acddb40f69fe5b464eab3edd0b26c7f13b40a88fca",
-      "size": 6917,
-      "content": "795dbf78aa8b93f2f24d02e3b3ffb939561276c9b8aaf2f43a82b13f411f938d",
-      "code": "f7620374663bf49af7dc653ed769b8e11b3da7df905ab1c8e0311494f7a4e33a",
-      "path": "domain-registrars/subreg-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/subreg-1.0.2.zip",
+      "sha256": "275b339f1a4f144862467e2094d3060772ff6512aee2cefd50da5770b75d9811",
+      "size": 6931,
+      "content": "92d3889ca594ab33903ca25d2f5e3b352849c62aee2e527bf4f45b318001960a",
+      "code": "24ad454d19665c21eb8716d0ce6b935e488b7cf811e13cb93dabfa124aec2242",
+      "path": "domain-registrars/subreg-1.0.2.zip"
     },
     {
       "slug": "synergywholesale",
