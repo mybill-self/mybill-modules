@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T14:29:43+00:00",
+  "generated_at": "2026-12-27T14:40:04+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -347,17 +347,17 @@
       "kind": "domain_providers",
       "name": "NameBright",
       "description": "US registrar by TurnCommerce. Availability, register, renew, nameservers, registrar lock, WHOIS privacy, EPP codes, DNS records and sync. The API has no transfer-in call, so transfers are queued for staff to start in the NameBright panel.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://www.namebright.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/namebright-1.0.1.zip",
-      "sha256": "44555074c7aff896a7073b112f85ba2090d27fcf3e15e6d533c8ed42cde74e23",
-      "size": 10007,
-      "content": "b2202743e3df85a8dad8bd9f101217f7e075afe8f88acda3fd6e1ec2a218bd1c",
-      "code": "73da645d3ba14f14f803ebe9400ad3589f351a60673aaa20a8dfbebfb2be60f9",
-      "path": "domain-registrars/namebright-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/namebright-1.0.2.zip",
+      "sha256": "d0431146a140e55ba18fc7c66ddd0863be469ebf06e072c38ed5daaaf0cf2537",
+      "size": 10248,
+      "content": "60604baff876497cbb2a88bf87a44a6e095a2eb2c2b4fef4edede9a8abeb68f7",
+      "code": "158e3a4a40b080085ce09da94fd5e1b13c6975bebcee32b89a056812e14900fe",
+      "path": "domain-registrars/namebright-1.0.2.zip"
     },
     {
       "slug": "namecrane",

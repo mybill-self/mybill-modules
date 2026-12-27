@@ -4,7 +4,7 @@
 
 US registrar by TurnCommerce. Availability, register, renew, nameservers, registrar lock, WHOIS privacy, EPP codes, DNS records and sync. The API has no transfer-in call, so transfers are queued for staff to start in the NameBright panel.
 
-**[Download version 1.0.1 (ZIP)](namebright-1.0.1.zip?raw=true)**
+**[Download version 1.0.2 (ZIP)](namebright-1.0.2.zip?raw=true)**
 
 - Website: https://www.namebright.com
 
@@ -33,7 +33,7 @@ US registrar by TurnCommerce. Availability, register, renew, nameservers, regist
 | Client ID | text | Yes |
 | Client Secret | password | Yes |
 
-- **Client ID**: Your NameBright login and API application name joined with a colon, for example mylogin:MyApp. Create the application under Settings → API in NameBright and allow this server's IP address.
+- **Client ID**: Copy the full client ID from API Management in NameBright, including the parts with colons. Add this server's outgoing IPv4 address to the IP whitelist of that API key.
 - **Client Secret**: Orders are paid from your NameBright account balance. There is no sandbox, so leave Test Mode off.
 
 ## Requirements
