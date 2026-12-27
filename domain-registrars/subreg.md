@@ -4,7 +4,7 @@
 
 One module for the three brands of the Subreg platform: subreg.cz, regtons.com and registar-domena.com. Availability, register, transfer, renew, nameservers, registrar lock, WHOIS proxy, EPP codes, DNS records, sync and price import.
 
-**[Download version 1.0.0 (ZIP)](subreg-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](subreg-1.0.1.zip?raw=true)**
 
 - Website: https://subreg.cz
 

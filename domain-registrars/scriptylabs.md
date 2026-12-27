@@ -4,7 +4,7 @@
 
 Rwandan domain provider (.rw and more). Availability, price import, nameservers, registrar lock, EPP codes, DNS records and sync. Its public API cannot place orders, so registrations, transfers and renewals are queued for staff to complete in the ScriptyLabs dashboard.
 
-**[Download version 1.0.0 (ZIP)](scriptylabs-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](scriptylabs-1.0.1.zip?raw=true)**
 
 - Website: https://scriptylabs.com
 

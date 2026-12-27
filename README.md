@@ -85,10 +85,10 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Regery](domain-registrars/regery.md) | 1.0.0 | [ZIP](domain-registrars/regery-1.0.0.zip?raw=true) |  |
 | [Reseller.ba](domain-registrars/resellerba.md) | 1.0.0 | [ZIP](domain-registrars/resellerba-1.0.0.zip?raw=true) |  |
 | [Reseller.id (ResellerID)](domain-registrars/resellerid.md) | 1.0.0 | [ZIP](domain-registrars/resellerid-1.0.0.zip?raw=true) |  |
-| [Sav](domain-registrars/sav.md) | 1.0.0 | [ZIP](domain-registrars/sav-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-sav) |
-| [ScriptyLabs](domain-registrars/scriptylabs.md) | 1.0.0 | [ZIP](domain-registrars/scriptylabs-1.0.0.zip?raw=true) |  |
-| [Site.eu](domain-registrars/site_eu.md) | 1.0.0 | [ZIP](domain-registrars/site_eu-1.0.0.zip?raw=true) |  |
-| [Subreg / Regtons / Registar-domena](domain-registrars/subreg.md) | 1.0.0 | [ZIP](domain-registrars/subreg-1.0.0.zip?raw=true) |  |
+| [Sav](domain-registrars/sav.md) | 1.0.1 | [ZIP](domain-registrars/sav-1.0.1.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-sav) |
+| [ScriptyLabs](domain-registrars/scriptylabs.md) | 1.0.1 | [ZIP](domain-registrars/scriptylabs-1.0.1.zip?raw=true) |  |
+| [Site.eu](domain-registrars/site_eu.md) | 1.0.1 | [ZIP](domain-registrars/site_eu-1.0.1.zip?raw=true) |  |
+| [Subreg / Regtons / Registar-domena](domain-registrars/subreg.md) | 1.0.1 | [ZIP](domain-registrars/subreg-1.0.1.zip?raw=true) |  |
 | [Synergy Wholesale](domain-registrars/synergywholesale.md) | 1.0.0 | [ZIP](domain-registrars/synergywholesale-1.0.0.zip?raw=true) |  |
 | [TPP Wholesale](domain-registrars/tppwholesale.md) | 1.0.0 | [ZIP](domain-registrars/tppwholesale-1.0.0.zip?raw=true) |  |
 | [TransIP](domain-registrars/transip.md) | 1.0.0 | [ZIP](domain-registrars/transip-1.0.0.zip?raw=true) |  |
