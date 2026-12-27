@@ -74,7 +74,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Joker.com](domain-registrars/joker.md) | 1.0.0 | [ZIP](domain-registrars/joker-1.0.0.zip?raw=true) |  |
 | [Liquid (ResellerCamp)](domain-registrars/liquid.md) | 1.0.0 | [ZIP](domain-registrars/liquid-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-liquid) |
 | [LWS](domain-registrars/lws.md) | 1.0.0 | [ZIP](domain-registrars/lws-1.0.0.zip?raw=true) |  |
-| [NameBright](domain-registrars/namebright.md) | 1.0.0 | [ZIP](domain-registrars/namebright-1.0.0.zip?raw=true) |  |
+| [NameBright](domain-registrars/namebright.md) | 1.0.1 | [ZIP](domain-registrars/namebright-1.0.1.zip?raw=true) |  |
 | [NameCrane](domain-registrars/namecrane.md) | 1.0.0 | [ZIP](domain-registrars/namecrane-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-namecrane) |
 | [NetEarthOne](domain-registrars/netearthone.md) | 1.0.0 | [ZIP](domain-registrars/netearthone-1.0.0.zip?raw=true) |  |
 | [Netim](domain-registrars/netim.md) | 1.0.0 | [ZIP](domain-registrars/netim-1.0.0.zip?raw=true) |  |

@@ -4,7 +4,7 @@
 
 US registrar by TurnCommerce. Availability, register, renew, nameservers, registrar lock, WHOIS privacy, EPP codes, DNS records and sync. The API has no transfer-in call, so transfers are queued for staff to start in the NameBright panel.
 
-**[Download version 1.0.0 (ZIP)](namebright-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](namebright-1.0.1.zip?raw=true)**
 
 - Website: https://www.namebright.com
 
