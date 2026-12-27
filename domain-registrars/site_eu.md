@@ -4,7 +4,7 @@
 
 Site.eu, a European registrar with more than 1,200 extensions. Orders are paid from your Site.eu wallet. Every order is priced first and refused if the name is premium or the term does not match. The API cannot change the transfer lock or WHOIS privacy of an existing domain, so do that in the Site.eu dashboard.
 
-**[Download version 1.0.2 (ZIP)](site_eu-1.0.2.zip?raw=true)**
+**[Download version 1.0.3 (ZIP)](site_eu-1.0.3.zip?raw=true)**
 
 - Website: https://site.eu
 

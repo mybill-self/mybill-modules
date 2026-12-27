@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T16:59:44+00:00",
+  "generated_at": "2026-12-27T17:46:21+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -568,34 +568,34 @@
       "kind": "domain_providers",
       "name": "ScriptyLabs",
       "description": "Rwandan domain provider (.rw and more). Availability, price import, nameservers, registrar lock, EPP codes, DNS records and sync. Its public API cannot place orders, so registrations, transfers and renewals are queued for staff to complete in the ScriptyLabs dashboard.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://scriptylabs.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/scriptylabs-1.0.1.zip",
-      "sha256": "f9c113c7eb6f3569a0c07ca58670a14ca4e279bb97bfa4737d9c512316ec3b39",
-      "size": 9432,
-      "content": "8d1f69c8739b24eb1a760694d54d3b6acbb8b599217179ad77536c1615fa80cf",
-      "code": "798819b525fc0c7065bc888565c4dd49b673718ac90cc96d729fc7433468d825",
-      "path": "domain-registrars/scriptylabs-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/scriptylabs-1.0.2.zip",
+      "sha256": "6d6b27af41a5f792e9892e2a2e80ac0360162ced6d4d162a58fcb1656cca74e8",
+      "size": 9489,
+      "content": "20a0272aaeaf32fb1989fc750df32d56b167ab129e5af4a1de92a1b152c65d1c",
+      "code": "c67dbff78280a9ca3cfee4de7247a0beceb3dd0b123d6ce6353cf18d95126e5d",
+      "path": "domain-registrars/scriptylabs-1.0.2.zip"
     },
     {
       "slug": "site_eu",
       "kind": "domain_providers",
       "name": "Site.eu",
       "description": "Site.eu, a European registrar with more than 1,200 extensions. Orders are paid from your Site.eu wallet. Every order is priced first and refused if the name is premium or the term does not match. The API cannot change the transfer lock or WHOIS privacy of an existing domain, so do that in the Site.eu dashboard.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "website": "https://site.eu",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/site_eu-1.0.2.zip",
-      "sha256": "48168912a6a4b51b720dd1ee898a3d146214d4390b4238d01185516327e0c00a",
-      "size": 8773,
-      "content": "f66dfd713a7ae2703948070a5011ced985f9182af0fdf77d808828e84984efc2",
-      "code": "84d3c503d0a20f339fba2b153d6fd6912447886947ea5729848f984db2f8a71c",
-      "path": "domain-registrars/site_eu-1.0.2.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/site_eu-1.0.3.zip",
+      "sha256": "e6663bfb5356f3e6f77367d484302b22b0376985d3bfe0b04ca364958d9f06cd",
+      "size": 9210,
+      "content": "f29ab5589c3a452b271673c09ba5664ab4d330575251f8be346ae9eea5c8b6f3",
+      "code": "8682bb11769fa3882828963eb062f3295aa114663b7442fb2a32f12236eb32d5",
+      "path": "domain-registrars/site_eu-1.0.3.zip"
     },
     {
       "slug": "subreg",
