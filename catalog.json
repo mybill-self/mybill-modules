@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T12:39:08+00:00",
+  "generated_at": "2026-12-27T12:52:25+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -551,17 +551,17 @@
       "kind": "domain_providers",
       "name": "Sav",
       "description": "Sav.com domain API. Sync, nameservers, privacy, transfer auth codes and price import. New registrations and renewals are placed at sav.com and confirmed here.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://www.sav.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/sav-1.0.1.zip",
-      "sha256": "d646ba48b6e96437067b7f1747d9cafd89f4dea0f0237bf576dcdede44587392",
-      "size": 5015,
-      "content": "1da1ec695b319afaf42e0c3509a75bed51f3701f494b1a0a5630f3c830b5fe89",
-      "code": "fc55b0ec5516388665630b50912fbb48fcdc6c75f364bdb7b1ed20f32e0fd317",
-      "path": "domain-registrars/sav-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/sav-1.0.2.zip",
+      "sha256": "078ac67bf0242c35e234ea3754a73493f86ff9a496776501364f2d8dffaa1085",
+      "size": 5233,
+      "content": "acf18c5e3ce96cc99679e942a68e93a96d7c4acf11ad29d403483e4d28f02e5d",
+      "code": "c21eafe58dea54936ad352fc30db14f33b3b78f947f90b21742564b1d7dcc6fe",
+      "path": "domain-registrars/sav-1.0.2.zip"
     },
     {
       "slug": "scriptylabs",

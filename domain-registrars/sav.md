@@ -4,7 +4,7 @@
 
 Sav.com domain API. Sync, nameservers, privacy, transfer auth codes and price import. New registrations and renewals are placed at sav.com and confirmed here.
 
-**[Download version 1.0.1 (ZIP)](sav-1.0.1.zip?raw=true)**
+**[Download version 1.0.2 (ZIP)](sav-1.0.2.zip?raw=true)**
 
 - Website: https://www.sav.com
 - Module page: https://github.com/mybill-self/mybill-sav
@@ -31,7 +31,7 @@ Sav.com domain API. Sync, nameservers, privacy, transfer auth codes and price im
 | --- | --- | --- |
 | API Key | password | Yes |
 
-- **API Key**: Request an API key from support@sav.com and whitelist this server's outgoing IPv4 address at Sav. MyBill always calls Sav over IPv4.
+- **API Key**: In Sav, open Settings, then API Access. Generate a key and add this server's outgoing IPv4 address under Allowed IPs. Making a new key at Sav stops the old one at once.
 
 ## Requirements
 
