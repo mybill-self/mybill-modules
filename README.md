@@ -49,7 +49,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Tap Payments](payment-gateways/tappayments.md) | 1.0.0 | [ZIP](payment-gateways/tappayments-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-tappayments) |
 | [toyyibPay](payment-gateways/toyyibpay.md) | 1.0.0 | [ZIP](payment-gateways/toyyibpay-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-toyyibpay) |
 
-## Domain registrars (42)
+## Domain registrars (44)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
@@ -61,11 +61,13 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [ConnectReseller](domain-registrars/connectreseller.md) | 1.0.0 | [ZIP](domain-registrars/connectreseller-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-connectreseller) |
 | [Cosmotown](domain-registrars/cosmotown.md) | 1.0.0 | [ZIP](domain-registrars/cosmotown-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-cosmotown) |
 | [Crazy Domains](domain-registrars/crazydomains.md) | 1.0.0 | [ZIP](domain-registrars/crazydomains-1.0.0.zip?raw=true) |  |
+| [Domain.af](domain-registrars/domainaf.md) | 1.0.0 | [ZIP](domain-registrars/domainaf-1.0.0.zip?raw=true) |  |
 | [DomainNameAPI](domain-registrars/domainnameapi.md) | 1.0.0 | [ZIP](domain-registrars/domainnameapi-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-domainnameapi) |
 | [DonDominio](domain-registrars/dondominio.md) | 1.0.0 | [ZIP](domain-registrars/dondominio-1.0.0.zip?raw=true) |  |
 | [EuroDNS](domain-registrars/eurodns.md) | 1.0.0 | [ZIP](domain-registrars/eurodns-1.0.0.zip?raw=true) |  |
 | [Gandi](domain-registrars/gandi.md) | 1.0.0 | [ZIP](domain-registrars/gandi-1.0.0.zip?raw=true) |  |
 | [get.bd](domain-registrars/getbd.md) | 1.0.0 | [ZIP](domain-registrars/getbd-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-getbd) |
+| [HiTechCloud](domain-registrars/hitechcloud.md) | 1.0.0 | [ZIP](domain-registrars/hitechcloud-1.0.0.zip?raw=true) |  |
 | [HostAfrica](domain-registrars/hostafrica.md) | 1.0.1 | [ZIP](domain-registrars/hostafrica-1.0.1.zip?raw=true) |  |
 | [Hostinger](domain-registrars/hostinger.md) | 1.0.0 | [ZIP](domain-registrars/hostinger-1.0.0.zip?raw=true) |  |
 | [Internet.bs](domain-registrars/internetbs.md) | 1.0.0 | [ZIP](domain-registrars/internetbs-1.0.0.zip?raw=true) |  |

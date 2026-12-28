@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T10:48:23+00:00",
+  "generated_at": "2026-12-28T11:16:47+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -139,6 +139,23 @@
       "path": "domain-registrars/crazydomains-1.0.0.zip"
     },
     {
+      "slug": "domainaf",
+      "kind": "domain_providers",
+      "name": "Domain.af",
+      "description": "Afghan registrar for .af extensions with reseller API. Availability, register, transfer, renew, nameservers, DNS records, lock, EPP code, WHOIS privacy, sync and price import. Orders are paid from your Domain.af account credit. Turning on WHOIS privacy for a domain that does not have it yet is also charged there.",
+      "version": "1.0.0",
+      "website": "https://www.domain.af",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/domainaf-1.0.0.zip",
+      "sha256": "274cb628b76470465ce72340f104fab292c9645486c816bb3cf3b416d514083d",
+      "size": 28987,
+      "content": "6a4f1a17042e23005fad9c64647df878e6d22ff4095b42b7fb29709d7b08475e",
+      "code": "af461f086a882f92b30b5cbde97507ec5e88e8540237d9d339d95423f0562b93",
+      "path": "domain-registrars/domainaf-1.0.0.zip"
+    },
+    {
       "slug": "domainnameapi",
       "kind": "domain_providers",
       "name": "DomainNameAPI",
@@ -222,6 +239,23 @@
       "content": "f684a1619f8958fba5dee54aa43bd3771240cb1210210781981851054ded5de0",
       "code": "b42b0bae5f8b95362c7c0ffe735c3fd25870fbebf68bf2ca62c43e85d5a6f0b2",
       "path": "domain-registrars/getbd-1.0.0.zip"
+    },
+    {
+      "slug": "hitechcloud",
+      "kind": "domain_providers",
+      "name": "HiTechCloud",
+      "description": "Vietnamese provider for .vn and international extensions. Availability, register, transfer, renew, nameservers, DNS records, lock, EPP code, privacy, sync and price import. Orders are paid from your HiTechCloud account credit. Extensions that need extra registrant papers must be registered in the HiTechCloud panel.",
+      "version": "1.0.0",
+      "website": "https://hitechcloud.vn",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/hitechcloud-1.0.0.zip",
+      "sha256": "031a2ea3af19e3515fa12fcdf1548bf85f3c5d80220dce26b48ed3fee0438f2b",
+      "size": 21595,
+      "content": "af27a798648842e44d8a765491404c29db52f3dfd772f83f0342fdf0bb923b48",
+      "code": "5ef2ae3e7c573afbba79a4dc1016bcc37ada5e6719867489bd4eae764de10f03",
+      "path": "domain-registrars/hitechcloud-1.0.0.zip"
     },
     {
       "slug": "hostafrica",
