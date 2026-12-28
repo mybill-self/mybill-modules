@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T11:16:47+00:00",
+  "generated_at": "2026-12-28T14:17:47+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -375,6 +375,23 @@
       "content": "0297ffde005b521754568f234ac023e692d08801600790a40c69ff3bbeff149b",
       "code": "70d8796dbadc50579afe1541509710e79c8281db62b791320300ce843e8a7c94",
       "path": "domain-registrars/lws-1.0.0.zip"
+    },
+    {
+      "slug": "nameam",
+      "kind": "domain_providers",
+      "name": "Name.am",
+      "description": "Armenian registrar for .am, .co.am and about 800 other extensions. Availability, register, transfer, renew, nameservers, DNS records, lock, EPP code, WHOIS privacy, sync and price import. Orders are paid from your Name.am balance. Name.am auto-renewal is turned off for domains registered here, so only paid MyBill renewals are charged.",
+      "version": "1.0.0",
+      "website": "https://name.am",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/nameam-1.0.0.zip",
+      "sha256": "2533e76604c7d651556cb7cb33ec66c04973bc00773aa01e44830d8b8e27c78b",
+      "size": 11588,
+      "content": "a4ec8e06b52f17d334dd6c035a59e5e1d6f9dfd5757f14ff4aa60612b807d34c",
+      "code": "25aa3bbb6d3af36d2b3fd86ccf72d137483537a32ec13152eab2377780b936f2",
+      "path": "domain-registrars/nameam-1.0.0.zip"
     },
     {
       "slug": "namebright",
