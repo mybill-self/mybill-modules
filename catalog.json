@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T17:59:36+00:00",
+  "generated_at": "2026-12-28T09:21:42+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -500,17 +500,17 @@
       "kind": "domain_providers",
       "name": "Reseller.ba",
       "description": "Bosnian reseller platform for .ba and international extensions. Availability, register, transfer, renew, nameservers, sync and price import. EPP codes are emailed to the registrant by Reseller.ba.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://www.reseller.ba",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/resellerba-1.0.0.zip",
-      "sha256": "e6a1162624a6203e54238f3f9fbb3cf849bf047fe26bbdaf7f1bd5cbae6bc4d3",
-      "size": 13939,
-      "content": "302b5cdd5715b8587f432cc1c4e605a686c3bdd28546f67fe2a0100c3e1231b5",
-      "code": "b23d875502862e2399675916cd2c5e59d49b3856cbaf29309f185db361bb05a8",
-      "path": "domain-registrars/resellerba-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/resellerba-1.0.1.zip",
+      "sha256": "d56601c4fe58384c3e26d25944dffa9ed88d3a063228a7a602e22b278c66558e",
+      "size": 14224,
+      "content": "389d90a12b008e3c28a55558a690fe1784bbc30a1629ada7d66225799414e3a9",
+      "code": "55264a1276315e94d7e50f34ad238af37cf33cc43b70fcb241c716146ea7a12e",
+      "path": "domain-registrars/resellerba-1.0.1.zip"
     },
     {
       "slug": "resellerid",
@@ -1191,6 +1191,23 @@
       "content": "7acc5b96a2afd9fec9c2d5c94f9073477146fdc701467dca87d69da6b8eaf1cf",
       "code": "7acc5b96a2afd9fec9c2d5c94f9073477146fdc701467dca87d69da6b8eaf1cf",
       "path": "payment-gateways/toyyibpay-1.0.0.zip"
+    },
+    {
+      "slug": "hostealo",
+      "kind": "providers",
+      "name": "Hostealo",
+      "description": "Sell and manage Hostealo VPS: automatic orders, power, reinstall, suspend and cancel through the Hostealo API.",
+      "version": "1.0.0",
+      "website": "https://hostealo.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostealo-1.0.0.zip",
+      "sha256": "92c67450d2dec0380399c0845f5a3d87c3a5d4480fad932c6f41ee10d064b5d4",
+      "size": 10170,
+      "content": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
+      "code": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
+      "path": "cloud-providers/hostealo-1.0.0.zip"
     },
     {
       "slug": "adminbolt",

@@ -83,7 +83,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [PlanetHoster](domain-registrars/planethoster.md) | 1.0.0 | [ZIP](domain-registrars/planethoster-1.0.0.zip?raw=true) |  |
 | [Realtime Register](domain-registrars/realtimeregister.md) | 1.0.0 | [ZIP](domain-registrars/realtimeregister-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-realtimeregister) |
 | [Regery](domain-registrars/regery.md) | 1.0.1 | [ZIP](domain-registrars/regery-1.0.1.zip?raw=true) |  |
-| [Reseller.ba](domain-registrars/resellerba.md) | 1.0.0 | [ZIP](domain-registrars/resellerba-1.0.0.zip?raw=true) |  |
+| [Reseller.ba](domain-registrars/resellerba.md) | 1.0.1 | [ZIP](domain-registrars/resellerba-1.0.1.zip?raw=true) |  |
 | [Reseller.id (ResellerID)](domain-registrars/resellerid.md) | 1.0.0 | [ZIP](domain-registrars/resellerid-1.0.0.zip?raw=true) |  |
 | [Sav](domain-registrars/sav.md) | 1.0.2 | [ZIP](domain-registrars/sav-1.0.2.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-sav) |
 | [ScriptyLabs](domain-registrars/scriptylabs.md) | 1.0.2 | [ZIP](domain-registrars/scriptylabs-1.0.2.zip?raw=true) |  |
@@ -121,3 +121,9 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [PowerDNS](server-modules/powerdns.md) | 1.0.0 | [ZIP](server-modules/powerdns-1.0.0.zip?raw=true) |  |
 | [SonicPanel](server-modules/sonicpanel.md) | 1.0.0 | [ZIP](server-modules/sonicpanel-1.0.0.zip?raw=true) |  |
 | [WP Squared](server-modules/wpsquared.md) | 1.0.0 | [ZIP](server-modules/wpsquared-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wpsquared) |
+
+## Cloud providers (1)
+
+| Module | Version | Download | GitHub |
+| --- | --- | --- | --- |
+| [Hostealo](cloud-providers/hostealo.md) | 1.0.0 | [ZIP](cloud-providers/hostealo-1.0.0.zip?raw=true) |  |

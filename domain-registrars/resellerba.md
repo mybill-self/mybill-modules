@@ -4,7 +4,7 @@
 
 Bosnian reseller platform for .ba and international extensions. Availability, register, transfer, renew, nameservers, sync and price import. EPP codes are emailed to the registrant by Reseller.ba.
 
-**[Download version 1.0.0 (ZIP)](resellerba-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](resellerba-1.0.1.zip?raw=true)**
 
 - Website: https://www.reseller.ba
 
