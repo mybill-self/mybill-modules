@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T09:21:42+00:00",
+  "generated_at": "2026-12-28T10:44:45+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -1208,6 +1208,23 @@
       "content": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
       "code": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
       "path": "cloud-providers/hostealo-1.0.0.zip"
+    },
+    {
+      "slug": "hostkey",
+      "kind": "providers",
+      "name": "Hostkey",
+      "description": "Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.",
+      "version": "1.0.0",
+      "website": "https://hostkey.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.0.zip",
+      "sha256": "6e3d4d92b34131d940e544047bca154e61b8b23b7abb8c2cdbcd3c0f4ffa5b5e",
+      "size": 13665,
+      "content": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
+      "code": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
+      "path": "cloud-providers/hostkey-1.0.0.zip"
     },
     {
       "slug": "adminbolt",

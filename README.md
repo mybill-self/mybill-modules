@@ -122,8 +122,9 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [SonicPanel](server-modules/sonicpanel.md) | 1.0.0 | [ZIP](server-modules/sonicpanel-1.0.0.zip?raw=true) |  |
 | [WP Squared](server-modules/wpsquared.md) | 1.0.0 | [ZIP](server-modules/wpsquared-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wpsquared) |
 
-## Cloud providers (1)
+## Cloud providers (2)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
 | [Hostealo](cloud-providers/hostealo.md) | 1.0.0 | [ZIP](cloud-providers/hostealo-1.0.0.zip?raw=true) |  |
+| [Hostkey](cloud-providers/hostkey.md) | 1.0.0 | [ZIP](cloud-providers/hostkey-1.0.0.zip?raw=true) |  |
