@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T10:44:45+00:00",
+  "generated_at": "2026-12-28T10:48:23+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -227,18 +227,18 @@
       "slug": "hostafrica",
       "kind": "domain_providers",
       "name": "HostAfrica",
-      "description": "Manage domains held in a HostAfrica account. Availability, nameservers, registrar lock and sync. The API cannot order domains, so registrations, transfers and renewals are left for staff to place in the HostAfrica panel.",
-      "version": "1.0.0",
+      "description": "Manage domains held in a HostAfrica account. Availability, nameservers, DNS records, registrar lock and sync. The API cannot order domains, so registrations, transfers and renewals are left for staff to place in the HostAfrica panel.",
+      "version": "1.0.1",
       "website": "https://www.hostafrica.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/hostafrica-1.0.0.zip",
-      "sha256": "48014c529c4293d19af739136a3f488d9f8180f8b3adb93a18498cbaa2c4a66f",
-      "size": 6906,
-      "content": "a0c92cb62cf02125d423758f57240d320d0acd053ac95c81f9cb608ac703bcdf",
-      "code": "163e6c0ab465136a2f15dc9c1d4f55af07b400e9c7c0c13456d072e0da2fe6f7",
-      "path": "domain-registrars/hostafrica-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/hostafrica-1.0.1.zip",
+      "sha256": "7b04cab06b36e41015bbdecd62198a3dbbe3950fca8e47016734aa70496f7238",
+      "size": 8711,
+      "content": "d06824ce71cf5620fadfe17bd1ac519f560e2028cc9ea5b8fd963bf3edd35703",
+      "code": "e53e82b842d271e654ff446402e992acd0155ef3bb6d2c7ebf15ffafb785fadc",
+      "path": "domain-registrars/hostafrica-1.0.1.zip"
     },
     {
       "slug": "hostinger",

@@ -66,7 +66,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [EuroDNS](domain-registrars/eurodns.md) | 1.0.0 | [ZIP](domain-registrars/eurodns-1.0.0.zip?raw=true) |  |
 | [Gandi](domain-registrars/gandi.md) | 1.0.0 | [ZIP](domain-registrars/gandi-1.0.0.zip?raw=true) |  |
 | [get.bd](domain-registrars/getbd.md) | 1.0.0 | [ZIP](domain-registrars/getbd-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-getbd) |
-| [HostAfrica](domain-registrars/hostafrica.md) | 1.0.0 | [ZIP](domain-registrars/hostafrica-1.0.0.zip?raw=true) |  |
+| [HostAfrica](domain-registrars/hostafrica.md) | 1.0.1 | [ZIP](domain-registrars/hostafrica-1.0.1.zip?raw=true) |  |
 | [Hostinger](domain-registrars/hostinger.md) | 1.0.0 | [ZIP](domain-registrars/hostinger-1.0.0.zip?raw=true) |  |
 | [Internet.bs](domain-registrars/internetbs.md) | 1.0.0 | [ZIP](domain-registrars/internetbs-1.0.0.zip?raw=true) |  |
 | [InterNetX AutoDNS](domain-registrars/autodns.md) | 1.0.0 | [ZIP](domain-registrars/autodns-1.0.0.zip?raw=true) |  |

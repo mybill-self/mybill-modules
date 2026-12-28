@@ -2,9 +2,9 @@
 
 <img src="hostafrica.svg" alt="HostAfrica logo" height="48">
 
-Manage domains held in a HostAfrica account. Availability, nameservers, registrar lock and sync. The API cannot order domains, so registrations, transfers and renewals are left for staff to place in the HostAfrica panel.
+Manage domains held in a HostAfrica account. Availability, nameservers, DNS records, registrar lock and sync. The API cannot order domains, so registrations, transfers and renewals are left for staff to place in the HostAfrica panel.
 
-**[Download version 1.0.0 (ZIP)](hostafrica-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](hostafrica-1.0.1.zip?raw=true)**
 
 - Website: https://www.hostafrica.com
 
@@ -13,6 +13,7 @@ Manage domains held in a HostAfrica account. Availability, nameservers, registra
 - Check domain availability
 - Sync expiry and status
 - Read and save nameservers
+- Manage DNS records
 - Set the registrar lock
 
 ## How to install
