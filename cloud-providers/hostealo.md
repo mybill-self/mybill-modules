@@ -1,8 +1,10 @@
 # Hostealo for MyBill
 
+<img src="hostealo.png" alt="Hostealo logo" height="48">
+
 Sell and manage Hostealo VPS: automatic orders, power, reinstall, suspend and cancel through the Hostealo API.
 
-**[Download version 1.0.0 (ZIP)](hostealo-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](hostealo-1.0.1.zip?raw=true)**
 
 - Website: https://hostealo.com
 

@@ -1,8 +1,10 @@
 # Hostkey for MyBill
 
+<img src="hostkey.svg" alt="Hostkey logo" height="48">
+
 Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.
 
-**[Download version 1.0.0 (ZIP)](hostkey-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](hostkey-1.0.1.zip?raw=true)**
 
 - Website: https://hostkey.com
 

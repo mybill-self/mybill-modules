@@ -129,5 +129,5 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
-| [Hostealo](cloud-providers/hostealo.md) | 1.0.0 | [ZIP](cloud-providers/hostealo-1.0.0.zip?raw=true) |  |
-| [Hostkey](cloud-providers/hostkey.md) | 1.0.0 | [ZIP](cloud-providers/hostkey-1.0.0.zip?raw=true) |  |
+| [Hostealo](cloud-providers/hostealo.md) | 1.0.1 | [ZIP](cloud-providers/hostealo-1.0.1.zip?raw=true) |  |
+| [Hostkey](cloud-providers/hostkey.md) | 1.0.1 | [ZIP](cloud-providers/hostkey-1.0.1.zip?raw=true) |  |

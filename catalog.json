@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T14:17:47+00:00",
+  "generated_at": "2026-12-28T14:20:08+00:00",
   "packages": [
     {
       "slug": "aeza",
@@ -1248,34 +1248,34 @@
       "kind": "providers",
       "name": "Hostealo",
       "description": "Sell and manage Hostealo VPS: automatic orders, power, reinstall, suspend and cancel through the Hostealo API.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://hostealo.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostealo-1.0.0.zip",
-      "sha256": "92c67450d2dec0380399c0845f5a3d87c3a5d4480fad932c6f41ee10d064b5d4",
-      "size": 10170,
-      "content": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostealo-1.0.1.zip",
+      "sha256": "945cdf7f7e85ea68b4f7662277bbd3d1b9c44673ea7fe1e3dc12e31f24b41b8a",
+      "size": 109624,
+      "content": "7ca0cfa5dbc81c731edea8ea4dbaf11f4c68d6d25c1d0f3c658069e6d5949d07",
       "code": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
-      "path": "cloud-providers/hostealo-1.0.0.zip"
+      "path": "cloud-providers/hostealo-1.0.1.zip"
     },
     {
       "slug": "hostkey",
       "kind": "providers",
       "name": "Hostkey",
       "description": "Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://hostkey.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.0.zip",
-      "sha256": "6e3d4d92b34131d940e544047bca154e61b8b23b7abb8c2cdbcd3c0f4ffa5b5e",
-      "size": 13665,
-      "content": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.1.zip",
+      "sha256": "32c6277c971322897d12eb851a61214fac904b2fe3510212dcb082f863be1091",
+      "size": 18130,
+      "content": "eb8afffe2eb137e2612783eb30ce67bc10824ccd375f6ca7233fac9c5ea4decc",
       "code": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
-      "path": "cloud-providers/hostkey-1.0.0.zip"
+      "path": "cloud-providers/hostkey-1.0.1.zip"
     },
     {
       "slug": "adminbolt",
