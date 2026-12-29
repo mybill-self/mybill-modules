@@ -18,8 +18,8 @@ Sell business email hosting on the client's own domain through your Positive Mai
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Positive Mailbox** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Positive Mailbox** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your Positive Mailbox details.
 
 ## Product settings

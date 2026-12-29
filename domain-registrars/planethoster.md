@@ -22,8 +22,8 @@ Canadian and French host with a domain reseller API. Availability, register, tra
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **PlanetHoster** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **PlanetHoster** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your PlanetHoster details.
 
 ## Settings

@@ -1,6 +1,6 @@
 # SonicPanel for MyBill
 
-SonicPanel server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords and report usage, automatically.
+Sell radio hosting on your SonicPanel server, with package changes, password changes and usage.
 
 **[Download version 1.0.0 (ZIP)](sonicpanel-1.0.0.zip?raw=true)**
 
@@ -16,8 +16,8 @@ SonicPanel server module for MyBill: create, suspend, unsuspend and terminate ac
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **SonicPanel** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **SonicPanel** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your SonicPanel details.
 
 ## Product settings

@@ -22,8 +22,8 @@ Domain reseller API from WBeen. Register, transfer and renew domains, manage nam
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **WBeen** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **WBeen** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your WBeen details.
 
 ## Settings

@@ -10,8 +10,8 @@ Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall,
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Hostkey** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Hostkey** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **App Store > Providers** and enter your Hostkey details.
 
 ## Settings

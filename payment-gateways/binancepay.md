@@ -20,8 +20,8 @@ USD, EUR, GBP, AUD, BRL, TRY, ARS, COP, MXN, ZAR, NGN, UAH, PLN, RON and CZK
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Binance Pay** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Binance Pay** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your Binance Pay details.
 
 ## Settings

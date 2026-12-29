@@ -24,8 +24,8 @@ Bangladeshi registrar for .bd, .com.bd and other extensions. Register, renew, tr
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **get.bd** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **get.bd** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your get.bd details.
 
 ## Settings

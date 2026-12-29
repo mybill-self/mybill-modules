@@ -1,6 +1,6 @@
 # NameCrane CraneMail for MyBill
 
-NameCrane CraneMail server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage and sign in to the control panel, automatically.
+Sell CraneMail email hosting from your NameCrane reseller account, with usage and one-click login for clients.
 
 **[Download version 1.0.0 (ZIP)](namecrane_mail-1.0.0.zip?raw=true)**
 
@@ -19,8 +19,8 @@ NameCrane CraneMail server module for MyBill: create, suspend, unsuspend and ter
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **NameCrane CraneMail** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **NameCrane CraneMail** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your NameCrane CraneMail details.
 
 ## Product settings

@@ -24,8 +24,8 @@ ConnectReseller domain reseller API. Register, transfer, renew, nameservers, DNS
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **ConnectReseller** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **ConnectReseller** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your ConnectReseller details.
 
 ## Settings

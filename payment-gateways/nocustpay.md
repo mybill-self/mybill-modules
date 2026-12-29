@@ -20,8 +20,8 @@ USD, EUR, GBP, CAD, AUD, JPY, CNY, KRW, INR, BDT, PKR, LKR, NPR, IDR, MYR, SGD, 
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **NoCustPay** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **NoCustPay** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your NoCustPay details.
 
 ## Settings

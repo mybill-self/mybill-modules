@@ -1,6 +1,6 @@
 # ClouDNS for MyBill
 
-ClouDNS server module for MyBill: create, suspend, unsuspend and terminate accounts and dns zone, automatically.
+Sell DNS hosting on ClouDNS. Each order gets its own zone.
 
 **[Download version 1.0.0 (ZIP)](cloudns-1.0.0.zip?raw=true)**
 
@@ -14,8 +14,8 @@ ClouDNS server module for MyBill: create, suspend, unsuspend and terminate accou
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **ClouDNS** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **ClouDNS** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your ClouDNS details.
 
 ## Requirements

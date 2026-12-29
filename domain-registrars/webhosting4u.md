@@ -23,8 +23,8 @@ Greek reseller for .gr, .ελ and international extensions, with no registry acc
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **WebHosting|4U** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **WebHosting|4U** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your WebHosting|4U details.
 
 ## Settings

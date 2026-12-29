@@ -1,5 +1,7 @@
 # toyyibPay for MyBill
 
+<img src="toyyibpay.svg" alt="toyyibPay logo" height="48">
+
 FPX online banking, cards, e-wallets and DuitNow QR in Malaysia through toyyibPay, confirmed with the toyyibPay API.
 
 **[Download version 1.0.0 (ZIP)](toyyibpay-1.0.0.zip?raw=true)**
@@ -18,8 +20,8 @@ MYR
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **toyyibPay** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **toyyibPay** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your toyyibPay details.
 
 ## Settings

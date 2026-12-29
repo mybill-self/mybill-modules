@@ -10,8 +10,8 @@ Sell and manage Hostealo VPS: automatic orders, power, reinstall, suspend and ca
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Hostealo** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Hostealo** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **App Store > Providers** and enter your Hostealo details.
 
 ## Settings

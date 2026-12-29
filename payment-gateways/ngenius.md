@@ -20,8 +20,8 @@ AED, USD, SAR, EUR, GBP, QAR and EGP
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **N-Genius (Network International)** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **N-Genius (Network International)** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your N-Genius (Network International) details.
 
 ## Settings

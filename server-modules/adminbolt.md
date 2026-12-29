@@ -1,6 +1,6 @@
 # adminbolt for MyBill
 
-adminbolt server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage and sign in to the control panel, automatically.
+Sell hosting on your adminbolt servers. Opens the account when an order is paid, follows billing after that and signs clients in to the panel.
 
 **[Download version 1.0.0 (ZIP)](adminbolt-1.0.0.zip?raw=true)**
 
@@ -19,8 +19,8 @@ adminbolt server module for MyBill: create, suspend, unsuspend and terminate acc
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **adminbolt** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **adminbolt** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your adminbolt details.
 
 ## Product settings

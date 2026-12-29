@@ -23,8 +23,8 @@ CentralNic Reseller, formerly RRPproxy. Availability, register, transfer, renew,
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **CentralNic Reseller** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **CentralNic Reseller** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your CentralNic Reseller details.
 
 ## Settings

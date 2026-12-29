@@ -24,8 +24,8 @@ One module for the three brands of the Subreg platform: subreg.cz, regtons.com a
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Subreg / Regtons / Registar-domena** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Subreg / Regtons / Registar-domena** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your Subreg / Regtons / Registar-domena details.
 
 ## Settings

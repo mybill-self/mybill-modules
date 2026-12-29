@@ -18,8 +18,8 @@ Manage domains held in a HostAfrica account. Availability, nameservers, DNS reco
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **HostAfrica** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **HostAfrica** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your HostAfrica details.
 
 ## Settings

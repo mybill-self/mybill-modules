@@ -1,6 +1,6 @@
 # WP Squared for MyBill
 
-WP Squared server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage, sign in to the control panel and change the primary domain, automatically.
+Sell managed WordPress on your WP Squared servers, with package changes, usage and one-click login for clients.
 
 **[Download version 1.0.0 (ZIP)](wpsquared-1.0.0.zip?raw=true)**
 
@@ -20,8 +20,8 @@ WP Squared server module for MyBill: create, suspend, unsuspend and terminate ac
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **WP Squared** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **WP Squared** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your WP Squared details.
 
 ## Product settings

@@ -21,8 +21,8 @@ Site.eu, a European registrar with more than 1,200 extensions. Orders are paid f
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Site.eu** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Site.eu** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your Site.eu details.
 
 ## Settings

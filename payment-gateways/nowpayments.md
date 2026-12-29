@@ -20,8 +20,8 @@ USD, EUR, GBP, CAD, AUD, JPY, INR, SGD, ZAR, BRL, NGN, TRY and AED
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **NOWPayments** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **NOWPayments** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your NOWPayments details.
 
 ## Settings

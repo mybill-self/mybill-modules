@@ -1,6 +1,6 @@
 # NovaPanel for MyBill
 
-NovaPanel server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage and sign in to the control panel, automatically.
+Sell hosting on your NovaPanel servers, with package changes, usage and one-click login for clients.
 
 **[Download version 1.0.0 (ZIP)](novapanel-1.0.0.zip?raw=true)**
 
@@ -17,8 +17,8 @@ NovaPanel server module for MyBill: create, suspend, unsuspend and terminate acc
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **NovaPanel** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **NovaPanel** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your NovaPanel details.
 
 ## Product settings

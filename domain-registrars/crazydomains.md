@@ -24,8 +24,8 @@ Crazy Domains and other Dreamscape brands, through the Dreamscape Reseller REST 
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Crazy Domains** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Crazy Domains** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your Crazy Domains details.
 
 ## Settings

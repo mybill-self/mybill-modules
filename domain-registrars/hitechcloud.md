@@ -24,8 +24,8 @@ Vietnamese provider for .vn and international extensions. Availability, register
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **HiTechCloud** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **HiTechCloud** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your HiTechCloud details.
 
 ## Settings

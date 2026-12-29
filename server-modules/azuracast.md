@@ -1,6 +1,6 @@
 # AzuraCast for MyBill
 
-AzuraCast server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage and sign in to the control panel, automatically.
+Sell internet radio on your AzuraCast server. Each order gets its own station, and clients sign in from the client area.
 
 **[Download version 1.0.0 (ZIP)](azuracast-1.0.0.zip?raw=true)**
 
@@ -17,8 +17,8 @@ AzuraCast server module for MyBill: create, suspend, unsuspend and terminate acc
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **AzuraCast** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **AzuraCast** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your AzuraCast details.
 
 ## Product settings

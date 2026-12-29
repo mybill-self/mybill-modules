@@ -25,8 +25,8 @@ NameCrane registrar: register, transfer, renew, nameservers, lock, EPP codes, WH
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **NameCrane** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **NameCrane** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your NameCrane details.
 
 ## Settings

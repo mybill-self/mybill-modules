@@ -1,8 +1,8 @@
 # CloudPanel for MyBill
 
-CloudPanel server module for MyBill: create, suspend, unsuspend and terminate accounts, change passwords and report usage, automatically.
+Sell hosting on your CloudPanel servers. Each order gets its own site and a panel login for the client.
 
-**[Download version 1.0.0 (ZIP)](cloudpanel-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](cloudpanel-1.0.1.zip?raw=true)**
 
 - Module page: https://github.com/mybill-self/mybill-cloudpanel
 
@@ -17,8 +17,8 @@ CloudPanel server module for MyBill: create, suspend, unsuspend and terminate ac
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **CloudPanel** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **CloudPanel** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your CloudPanel details.
 
 ## Product settings

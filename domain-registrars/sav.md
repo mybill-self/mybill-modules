@@ -21,8 +21,8 @@ Sav.com domain API. Sync, nameservers, privacy, transfer auth codes and price im
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Sav** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Sav** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your Sav details.
 
 ## Settings

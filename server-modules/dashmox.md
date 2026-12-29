@@ -1,6 +1,6 @@
 # Dashmox for MyBill
 
-Dashmox server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, report usage and sign in to the control panel, automatically.
+Sell PHP, Node.js and static website hosting on Dashmox, with package changes, usage and one-click login for clients.
 
 **[Download version 1.0.0 (ZIP)](dashmox-1.0.0.zip?raw=true)**
 
@@ -16,8 +16,8 @@ Dashmox server module for MyBill: create, suspend, unsuspend and terminate accou
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Dashmox** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Dashmox** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your Dashmox details.
 
 ## Product settings

@@ -1,6 +1,6 @@
 # PowerDNS for MyBill
 
-PowerDNS server module for MyBill: create, suspend, unsuspend and terminate accounts and dns zone, automatically.
+Sell DNS hosting on your own PowerDNS server. Each order gets its own zone.
 
 **[Download version 1.0.0 (ZIP)](powerdns-1.0.0.zip?raw=true)**
 
@@ -14,8 +14,8 @@ PowerDNS server module for MyBill: create, suspend, unsuspend and terminate acco
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **PowerDNS** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **PowerDNS** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your PowerDNS details.
 
 ## Requirements

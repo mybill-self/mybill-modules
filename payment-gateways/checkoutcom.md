@@ -20,8 +20,8 @@ USD, EUR, GBP, CAD, AUD, NZD, CHF, SEK, NOK, DKK, PLN, CZK, AED, SAR, QAR, KWD, 
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Checkout.com** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Checkout.com** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your Checkout.com details.
 
 ## Settings

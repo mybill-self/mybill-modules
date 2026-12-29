@@ -15,8 +15,8 @@ Aeza domain search and DNS zones. Availability and DNS records work from here. A
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **Aeza** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **Aeza** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your Aeza details.
 
 ## Settings

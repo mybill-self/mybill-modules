@@ -5,10 +5,10 @@ Modules for [MyBill](https://mybill.com.bd).
 ## How to install
 
 1. Download the ZIP of the module you want from the lists below.
-2. In MyBill, open **App Store > Modules** and choose **Upload Module**.
+2. In MyBill, open **App Store** and choose **Upload Module**.
 3. Turn it on in its settings.
 
-You can also press **Install** under New Modules in the App Store. New modules show up there by themselves, without updating MyBill.
+You can also press **Install** in the App Store. New modules show up there by themselves, without updating MyBill.
 
 Module uploads need MyBill 1.0.64 or newer.
 
@@ -99,7 +99,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [WBeen](domain-registrars/wbeen.md) | 1.0.0 | [ZIP](domain-registrars/wbeen-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wbeen) |
 | [WebHosting\|4U](domain-registrars/webhosting4u.md) | 1.0.0 | [ZIP](domain-registrars/webhosting4u-1.0.0.zip?raw=true) |  |
 
-## Server modules (21)
+## Server modules (23)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [AzuraCast](server-modules/azuracast.md) | 1.0.0 | [ZIP](server-modules/azuracast-1.0.0.zip?raw=true) |  |
 | [Bunny DNS](server-modules/bunny_dns.md) | 1.0.0 | [ZIP](server-modules/bunny_dns-1.0.0.zip?raw=true) |  |
 | [ClouDNS](server-modules/cloudns.md) | 1.0.0 | [ZIP](server-modules/cloudns-1.0.0.zip?raw=true) |  |
-| [CloudPanel](server-modules/cloudpanel.md) | 1.0.0 | [ZIP](server-modules/cloudpanel-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-cloudpanel) |
+| [CloudPanel](server-modules/cloudpanel.md) | 1.0.1 | [ZIP](server-modules/cloudpanel-1.0.1.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-cloudpanel) |
 | [Dashmox](server-modules/dashmox.md) | 1.0.0 | [ZIP](server-modules/dashmox-1.0.0.zip?raw=true) |  |
 | [deSEC](server-modules/desec.md) | 1.0.0 | [ZIP](server-modules/desec-1.0.0.zip?raw=true) |  |
 | [DigitalOcean DNS](server-modules/digitalocean_dns.md) | 1.0.0 | [ZIP](server-modules/digitalocean_dns-1.0.0.zip?raw=true) |  |
@@ -116,6 +116,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Hetzner DNS](server-modules/hetzner_dns.md) | 1.0.0 | [ZIP](server-modules/hetzner_dns-1.0.0.zip?raw=true) |  |
 | [InterWorx](server-modules/interworx.md) | 1.0.0 | [ZIP](server-modules/interworx-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-interworx) |
 | [LiteSpeed Licenses](server-modules/litespeed.md) | 1.0.0 | [ZIP](server-modules/litespeed-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-litespeed) |
+| [mailcow](server-modules/mailcow.md) | 1.0.0 | [ZIP](server-modules/mailcow-1.0.0.zip?raw=true) |  |
 | [MXroute](server-modules/mxroute.md) | 1.0.0 | [ZIP](server-modules/mxroute-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-mxroute) |
 | [NameCrane CraneMail](server-modules/namecrane_mail.md) | 1.0.0 | [ZIP](server-modules/namecrane_mail-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-namecrane-mail) |
 | [NovaPanel](server-modules/novapanel.md) | 1.0.0 | [ZIP](server-modules/novapanel-1.0.0.zip?raw=true) |  |
@@ -123,6 +124,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Positive Mailbox](server-modules/positivemailbox.md) | 1.0.0 | [ZIP](server-modules/positivemailbox-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-positivemailbox) |
 | [PowerDNS](server-modules/powerdns.md) | 1.0.0 | [ZIP](server-modules/powerdns-1.0.0.zip?raw=true) |  |
 | [SonicPanel](server-modules/sonicpanel.md) | 1.0.0 | [ZIP](server-modules/sonicpanel-1.0.0.zip?raw=true) |  |
+| [Stalwart](server-modules/stalwart.md) | 1.0.0 | [ZIP](server-modules/stalwart-1.0.0.zip?raw=true) |  |
 | [WP Squared](server-modules/wpsquared.md) | 1.0.0 | [ZIP](server-modules/wpsquared-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wpsquared) |
 
 ## Cloud providers (2)

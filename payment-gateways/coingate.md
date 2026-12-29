@@ -20,8 +20,8 @@ USD, EUR, GBP, CAD, AUD, JPY, CHF, SEK, NOK, DKK, PLN, CZK, RON, INR, SGD, ZAR, 
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **CoinGate** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **CoinGate** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Payment Gateways** and enter your CoinGate details.
 
 ## Settings

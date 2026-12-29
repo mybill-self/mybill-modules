@@ -21,8 +21,8 @@ Luxembourg registrar for European and global extensions. Availability, register,
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **EuroDNS** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **EuroDNS** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your EuroDNS details.
 
 ## Settings

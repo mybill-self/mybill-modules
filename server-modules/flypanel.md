@@ -1,6 +1,6 @@
 # FlyPanel for MyBill
 
-FlyPanel server module for MyBill: create, suspend, unsuspend and terminate accounts, change packages, change passwords, report usage and sign in to the control panel, automatically.
+Sell hosting on your FlyPanel servers, with package changes, usage and one-click login for clients.
 
 **[Download version 1.0.0 (ZIP)](flypanel-1.0.0.zip?raw=true)**
 
@@ -19,8 +19,8 @@ FlyPanel server module for MyBill: create, suspend, unsuspend and terminate acco
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **FlyPanel** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **FlyPanel** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Servers** and enter your FlyPanel details.
 
 ## Product settings

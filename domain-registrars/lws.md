@@ -20,8 +20,8 @@ French host and registrar. Availability, price import, nameservers, transfer loc
 
 ## How to install
 
-1. In MyBill, open **App Store > Modules**.
-2. Find **LWS** under New Modules and press **Install**, or press **Upload Module** and choose the ZIP.
+1. In MyBill, open **App Store**.
+2. Find **LWS** and press **Install**, or press **Upload Module** and choose the ZIP.
 3. Open **Settings > Domains** and enter your LWS details.
 
 ## Settings
