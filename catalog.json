@@ -1,7 +1,24 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T18:36:22+00:00",
+  "generated_at": "2026-12-30T07:22:29+00:00",
   "packages": [
+    {
+      "slug": "sms_packages",
+      "kind": "addons",
+      "name": "SMS Packages",
+      "description": "Sell SMS packages to your customers. They pay from their account balance and send their own messages from the client area.",
+      "version": "1.0.0",
+      "website": "https://mybill.com.bd",
+      "min_mybill": "1.0.65",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/addons/sms_packages-1.0.0.zip",
+      "sha256": "bf017a741874a963e7f27685f2a8eca4076da17d31ff3d0ec63483470b672519",
+      "size": 10314,
+      "content": "e5a632c9113210394d402a252549d60a4bf5f8c6c050ea8e9906577775ae416e",
+      "code": "171cecdf9a40f8802c9a26a758e80593fb0e60469365ad052d5a91dd7e893af6",
+      "path": "addons/sms_packages-1.0.0.zip"
+    },
     {
       "slug": "aeza",
       "kind": "domain_providers",
@@ -54,6 +71,23 @@
       "path": "domain-registrars/atakdomain-1.0.0.zip"
     },
     {
+      "slug": "atw",
+      "kind": "domain_providers",
+      "name": "ATW Internet",
+      "description": "Hungarian registrar for .hu and many other extensions. Availability, register, transfer, renew, nameservers, sync and price import. Each order creates an ATW invoice that is paid from your ATW credit. Registrations are for 1 year. The API has no EPP code, registrar lock or WHOIS privacy setting.",
+      "version": "1.0.0",
+      "website": "https://atw.hu",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/atw-1.0.0.zip",
+      "sha256": "869d437c16c34ad1410887482ea2590f72c3d05da390003030f8ffb3035077e4",
+      "size": 14026,
+      "content": "c8306fc5a47c40954c038526417a40f89cc8a5e42e860b7a49a64d702cbe1be0",
+      "code": "721fe1fd2ef230ad539e4b9007f906da7159ca14d97630b5c1ed48242d4cb0d2",
+      "path": "domain-registrars/atw-1.0.0.zip"
+    },
+    {
       "slug": "autodns",
       "kind": "domain_providers",
       "name": "InterNetX AutoDNS",
@@ -86,6 +120,23 @@
       "content": "6a685993bcf2763e445274264b52d6d9b054a4e040b769e3ef719f830db6058f",
       "code": "18a5adf4a9e6030065259d9a01936e6c0d6b68f0754280dc955d8e7bd20f6c4d",
       "path": "domain-registrars/centralnicreseller-1.0.0.zip"
+    },
+    {
+      "slug": "cloudflare",
+      "kind": "domain_providers",
+      "name": "Cloudflare Registrar",
+      "description": "Register and transfer domains at cost through your Cloudflare account. Availability, register, transfer and sync. Domains always use Cloudflare nameservers. The API cannot renew domains, so renewals are left for staff to place in the Cloudflare dashboard. Orders are charged to the default payment method of the Cloudflare account.",
+      "version": "1.0.0",
+      "website": "https://www.cloudflare.com/products/registrar/",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/cloudflare-1.0.0.zip",
+      "sha256": "c7151cac1b5b298be96857e95b50c21c32bd56d7375a769bfa32aa15d727cb27",
+      "size": 6076,
+      "content": "a1d9f98f4e9673949326bfb0211ad6f6a9c3667d9be420c4ec49ccc36e8e1035",
+      "code": "2361e7eb2962111b7b25bb47e2c945f6efafbaa8f675f486728b798b838c3c28",
+      "path": "domain-registrars/cloudflare-1.0.0.zip"
     },
     {
       "slug": "connectreseller",
@@ -239,6 +290,23 @@
       "content": "f684a1619f8958fba5dee54aa43bd3771240cb1210210781981851054ded5de0",
       "code": "b42b0bae5f8b95362c7c0ffe735c3fd25870fbebf68bf2ca62c43e85d5a6f0b2",
       "path": "domain-registrars/getbd-1.0.0.zip"
+    },
+    {
+      "slug": "gname",
+      "kind": "domain_providers",
+      "name": "Gname",
+      "description": "Singapore registrar with reseller prices for many extensions. Availability, register, transfer, renew, nameservers, DNS records, EPP code, sync and price import. Orders are paid from your Gname balance. The API has no registrar lock or WHOIS privacy setting.",
+      "version": "1.0.0",
+      "website": "https://www.gname.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/gname-1.0.0.zip",
+      "sha256": "9bfaecbc52525e9818a42d45d80f98f10fbd192e37930ecc288e9290c1ff50e5",
+      "size": 15235,
+      "content": "4acbd4e4633c1f5371572542e868721471097f69c33036b70fe60948b7a1af1e",
+      "code": "45d9bd7e37e996ae34f6c8ef24fb937b919d59045789086402ef8cf916d32a95",
+      "path": "domain-registrars/gname-1.0.0.zip"
     },
     {
       "slug": "hitechcloud",
@@ -1193,6 +1261,23 @@
       "path": "payment-gateways/profess0rpay-1.0.0.zip"
     },
     {
+      "slug": "revolut",
+      "kind": "payment-gateways",
+      "name": "Revolut",
+      "description": "Cards, Revolut Pay, Apple Pay and Google Pay on a payment page hosted by Revolut, with refunds. Every payment is checked with Revolut before an invoice is marked paid.",
+      "version": "1.0.0",
+      "website": "https://www.revolut.com/business/online-payments/",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/payment-gateways/revolut-1.0.0.zip",
+      "sha256": "7cf14593142c00fd35993341aea71d44edef025622bb9c2e79734bb65ada4717",
+      "size": 4412,
+      "content": "3ac432065d003e197fe1059d52d77de81313a293dc977daef22df1fee139542b",
+      "code": "7110ed8b7b4271bf8fe983c0542b73d7315b9a0c4818498c7715b5862a8c1936",
+      "path": "payment-gateways/revolut-1.0.0.zip"
+    },
+    {
       "slug": "skrill",
       "kind": "payment-gateways",
       "name": "Skrill",
@@ -1244,6 +1329,40 @@
       "path": "payment-gateways/toyyibpay-1.0.0.zip"
     },
     {
+      "slug": "cherryservers",
+      "kind": "providers",
+      "name": "Cherry Servers",
+      "description": "Sell and manage Cherry Servers VPS and dedicated servers: automatic orders, power, reinstall, rescue mode, reverse DNS, suspend and delete.",
+      "version": "1.0.0",
+      "website": "https://www.cherryservers.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/cherryservers-1.0.0.zip",
+      "sha256": "34df29122ab573f8fe786d67020cb8fddc37f57ae1a14b79f9f37347c3e58705",
+      "size": 16996,
+      "content": "68e370904c09fae47ffb7b119172e09db8ab38f4edfe60dd87b5d9d31f9f8929",
+      "code": "194610a9562d851718cd77d78661fe9bdb5f7d262fb509f49c68ac53bd8d0ea1",
+      "path": "cloud-providers/cherryservers-1.0.0.zip"
+    },
+    {
+      "slug": "datalix",
+      "kind": "providers",
+      "name": "Datalix",
+      "description": "Sell and manage Datalix KVM servers and S3 object storage in Frankfurt. Dedicated servers you already have can be linked and managed too.",
+      "version": "1.0.0",
+      "website": "https://datalix.eu",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/datalix-1.0.0.zip",
+      "sha256": "48fc63f1a0514d2c24ab6f661381f8b1e38a38df77f2c13db72dac634aebff32",
+      "size": 28401,
+      "content": "66d715714544862f0a6bffe2283946b2cd4f331c84e0d0907ba1e97527c9e24b",
+      "code": "a8aca4ef826c6e5820839ba413dc2724bc950fa825d03e4d0253a8c82d4c72e5",
+      "path": "cloud-providers/datalix-1.0.0.zip"
+    },
+    {
       "slug": "hostealo",
       "kind": "providers",
       "name": "Hostealo",
@@ -1276,6 +1395,23 @@
       "content": "eb8afffe2eb137e2612783eb30ce67bc10824ccd375f6ca7233fac9c5ea4decc",
       "code": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
       "path": "cloud-providers/hostkey-1.0.1.zip"
+    },
+    {
+      "slug": "vdsina",
+      "kind": "providers",
+      "name": "VDSina",
+      "description": "Sell and manage VDSina servers: automatic orders, reboot, reinstall, password reset, reverse DNS and delete through the VDSina API.",
+      "version": "1.0.0",
+      "website": "https://www.vdsina.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/vdsina-1.0.0.zip",
+      "sha256": "e79e3fc2080ca804c3736eace511109cec84bc8c1f98f95938f5900da47fca16",
+      "size": 17256,
+      "content": "4299718024659cb1877e6616438f53ba7b1b863faa1d32bdcb7b913963e0d7ba",
+      "code": "a7c1de8dedc54faa0eab55a38c3198932147106db91df1025e67acaa208db592",
+      "path": "cloud-providers/vdsina-1.0.0.zip"
     },
     {
       "slug": "adminbolt",
@@ -1429,6 +1565,23 @@
       "content": "e4bf7edd481b53633e2ad34966cf7d4757a1f78cbdf231452b9aaa38ef3ba518",
       "code": "e4bf7edd481b53633e2ad34966cf7d4757a1f78cbdf231452b9aaa38ef3ba518",
       "path": "server-modules/flypanel-1.0.0.zip"
+    },
+    {
+      "slug": "fspbx",
+      "kind": "servers",
+      "name": "FS PBX",
+      "description": "Sell phone systems on your FS PBX server. Each order gets its own address and SIP extensions, and clients see their phone settings and numbers in the client area.",
+      "version": "1.0.0",
+      "website": "https://mybill.com.bd",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/server-modules/fspbx-1.0.0.zip",
+      "sha256": "7e5ee31c1383261ec18c417a1ccd1132eab5e6e7a1f035d9866656adfb7b322d",
+      "size": 5275,
+      "content": "6be6b3c9fa01c5afed0b8668a981d4e4b47e3add63c9b52a4e0a8c685d597caf",
+      "code": "6be6b3c9fa01c5afed0b8668a981d4e4b47e3add63c9b52a4e0a8c685d597caf",
+      "path": "server-modules/fspbx-1.0.0.zip"
     },
     {
       "slug": "hetzner_dns",

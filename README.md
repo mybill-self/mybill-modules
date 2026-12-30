@@ -16,7 +16,7 @@ The most used modules, such as Stripe, PayPal, bKash, cPanel, Plesk, Namecheap a
 
 Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-self/mybill-sdk).
 
-## Payment gateways (28)
+## Payment gateways (29)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
@@ -45,11 +45,12 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Paytm](payment-gateways/paytm.md) | 1.0.0 | [ZIP](payment-gateways/paytm-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-paytm) |
 | [Perfect Money](payment-gateways/perfectmoney.md) | 1.0.0 | [ZIP](payment-gateways/perfectmoney-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-perfectmoney) |
 | [Profess0rPay](payment-gateways/profess0rpay.md) | 1.0.0 | [ZIP](payment-gateways/profess0rpay-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-profess0rpay) |
+| [Revolut](payment-gateways/revolut.md) | 1.0.0 | [ZIP](payment-gateways/revolut-1.0.0.zip?raw=true) |  |
 | [Skrill](payment-gateways/skrill.md) | 1.0.0 | [ZIP](payment-gateways/skrill-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-skrill) |
 | [Tap Payments](payment-gateways/tappayments.md) | 1.0.0 | [ZIP](payment-gateways/tappayments-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-tappayments) |
 | [toyyibPay](payment-gateways/toyyibpay.md) | 1.0.0 | [ZIP](payment-gateways/toyyibpay-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-toyyibpay) |
 
-## Domain registrars (45)
+## Domain registrars (48)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
@@ -57,7 +58,9 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Amazon Route 53 Domains](domain-registrars/route53.md) | 1.0.0 | [ZIP](domain-registrars/route53-1.0.0.zip?raw=true) |  |
 | [Ascio](domain-registrars/ascio.md) | 1.0.0 | [ZIP](domain-registrars/ascio-1.0.0.zip?raw=true) |  |
 | [Atak Domain](domain-registrars/atakdomain.md) | 1.0.0 | [ZIP](domain-registrars/atakdomain-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-atakdomain) |
+| [ATW Internet](domain-registrars/atw.md) | 1.0.0 | [ZIP](domain-registrars/atw-1.0.0.zip?raw=true) |  |
 | [CentralNic Reseller](domain-registrars/centralnicreseller.md) | 1.0.0 | [ZIP](domain-registrars/centralnicreseller-1.0.0.zip?raw=true) |  |
+| [Cloudflare Registrar](domain-registrars/cloudflare.md) | 1.0.0 | [ZIP](domain-registrars/cloudflare-1.0.0.zip?raw=true) |  |
 | [ConnectReseller](domain-registrars/connectreseller.md) | 1.0.0 | [ZIP](domain-registrars/connectreseller-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-connectreseller) |
 | [Cosmotown](domain-registrars/cosmotown.md) | 1.0.0 | [ZIP](domain-registrars/cosmotown-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-cosmotown) |
 | [Crazy Domains](domain-registrars/crazydomains.md) | 1.0.0 | [ZIP](domain-registrars/crazydomains-1.0.0.zip?raw=true) |  |
@@ -67,6 +70,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [EuroDNS](domain-registrars/eurodns.md) | 1.0.0 | [ZIP](domain-registrars/eurodns-1.0.0.zip?raw=true) |  |
 | [Gandi](domain-registrars/gandi.md) | 1.0.0 | [ZIP](domain-registrars/gandi-1.0.0.zip?raw=true) |  |
 | [get.bd](domain-registrars/getbd.md) | 1.0.0 | [ZIP](domain-registrars/getbd-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-getbd) |
+| [Gname](domain-registrars/gname.md) | 1.0.0 | [ZIP](domain-registrars/gname-1.0.0.zip?raw=true) |  |
 | [HiTechCloud](domain-registrars/hitechcloud.md) | 1.0.0 | [ZIP](domain-registrars/hitechcloud-1.0.0.zip?raw=true) |  |
 | [HostAfrica](domain-registrars/hostafrica.md) | 1.0.1 | [ZIP](domain-registrars/hostafrica-1.0.1.zip?raw=true) |  |
 | [Hostinger](domain-registrars/hostinger.md) | 1.0.0 | [ZIP](domain-registrars/hostinger-1.0.0.zip?raw=true) |  |
@@ -99,7 +103,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [WBeen](domain-registrars/wbeen.md) | 1.0.0 | [ZIP](domain-registrars/wbeen-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wbeen) |
 | [WebHosting\|4U](domain-registrars/webhosting4u.md) | 1.0.0 | [ZIP](domain-registrars/webhosting4u-1.0.0.zip?raw=true) |  |
 
-## Server modules (23)
+## Server modules (24)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
@@ -113,6 +117,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [deSEC](server-modules/desec.md) | 1.0.0 | [ZIP](server-modules/desec-1.0.0.zip?raw=true) |  |
 | [DigitalOcean DNS](server-modules/digitalocean_dns.md) | 1.0.0 | [ZIP](server-modules/digitalocean_dns-1.0.0.zip?raw=true) |  |
 | [FlyPanel](server-modules/flypanel.md) | 1.0.0 | [ZIP](server-modules/flypanel-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-flypanel) |
+| [FS PBX](server-modules/fspbx.md) | 1.0.0 | [ZIP](server-modules/fspbx-1.0.0.zip?raw=true) |  |
 | [Hetzner DNS](server-modules/hetzner_dns.md) | 1.0.0 | [ZIP](server-modules/hetzner_dns-1.0.0.zip?raw=true) |  |
 | [InterWorx](server-modules/interworx.md) | 1.0.0 | [ZIP](server-modules/interworx-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-interworx) |
 | [LiteSpeed Licenses](server-modules/litespeed.md) | 1.0.0 | [ZIP](server-modules/litespeed-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-litespeed) |
@@ -127,9 +132,18 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Stalwart](server-modules/stalwart.md) | 1.0.0 | [ZIP](server-modules/stalwart-1.0.0.zip?raw=true) |  |
 | [WP Squared](server-modules/wpsquared.md) | 1.0.0 | [ZIP](server-modules/wpsquared-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wpsquared) |
 
-## Cloud providers (2)
+## Cloud providers (5)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
+| [Cherry Servers](cloud-providers/cherryservers.md) | 1.0.0 | [ZIP](cloud-providers/cherryservers-1.0.0.zip?raw=true) |  |
+| [Datalix](cloud-providers/datalix.md) | 1.0.0 | [ZIP](cloud-providers/datalix-1.0.0.zip?raw=true) |  |
 | [Hostealo](cloud-providers/hostealo.md) | 1.0.1 | [ZIP](cloud-providers/hostealo-1.0.1.zip?raw=true) |  |
 | [Hostkey](cloud-providers/hostkey.md) | 1.0.1 | [ZIP](cloud-providers/hostkey-1.0.1.zip?raw=true) |  |
+| [VDSina](cloud-providers/vdsina.md) | 1.0.0 | [ZIP](cloud-providers/vdsina-1.0.0.zip?raw=true) |  |
+
+## Add-ons (1)
+
+| Module | Version | Download | GitHub |
+| --- | --- | --- | --- |
+| [SMS Packages](addons/sms_packages.md) | 1.0.0 | [ZIP](addons/sms_packages-1.0.0.zip?raw=true) |  |
