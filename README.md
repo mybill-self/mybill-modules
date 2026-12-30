@@ -58,7 +58,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Amazon Route 53 Domains](domain-registrars/route53.md) | 1.0.0 | [ZIP](domain-registrars/route53-1.0.0.zip?raw=true) |  |
 | [Ascio](domain-registrars/ascio.md) | 1.0.0 | [ZIP](domain-registrars/ascio-1.0.0.zip?raw=true) |  |
 | [Atak Domain](domain-registrars/atakdomain.md) | 1.0.0 | [ZIP](domain-registrars/atakdomain-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-atakdomain) |
-| [ATW Internet](domain-registrars/atw.md) | 1.0.0 | [ZIP](domain-registrars/atw-1.0.0.zip?raw=true) |  |
+| [ATW Internet](domain-registrars/atw.md) | 1.0.1 | [ZIP](domain-registrars/atw-1.0.1.zip?raw=true) |  |
 | [CentralNic Reseller](domain-registrars/centralnicreseller.md) | 1.0.0 | [ZIP](domain-registrars/centralnicreseller-1.0.0.zip?raw=true) |  |
 | [Cloudflare Registrar](domain-registrars/cloudflare.md) | 1.0.1 | [ZIP](domain-registrars/cloudflare-1.0.1.zip?raw=true) |  |
 | [ConnectReseller](domain-registrars/connectreseller.md) | 1.0.0 | [ZIP](domain-registrars/connectreseller-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-connectreseller) |
@@ -133,14 +133,15 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Stalwart](server-modules/stalwart.md) | 1.0.0 | [ZIP](server-modules/stalwart-1.0.0.zip?raw=true) |  |
 | [WP Squared](server-modules/wpsquared.md) | 1.0.0 | [ZIP](server-modules/wpsquared-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wpsquared) |
 
-## Cloud providers (5)
+## Cloud providers (6)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
 | [Cherry Servers](cloud-providers/cherryservers.md) | 1.0.0 | [ZIP](cloud-providers/cherryservers-1.0.0.zip?raw=true) |  |
 | [Datalix](cloud-providers/datalix.md) | 1.0.0 | [ZIP](cloud-providers/datalix-1.0.0.zip?raw=true) |  |
-| [Hostealo](cloud-providers/hostealo.md) | 1.0.1 | [ZIP](cloud-providers/hostealo-1.0.1.zip?raw=true) |  |
+| [Hostealo](cloud-providers/hostealo.md) | 1.0.2 | [ZIP](cloud-providers/hostealo-1.0.2.zip?raw=true) |  |
 | [Hostkey](cloud-providers/hostkey.md) | 1.0.3 | [ZIP](cloud-providers/hostkey-1.0.3.zip?raw=true) |  |
+| [netcup](cloud-providers/netcup.md) | 1.0.0 | [ZIP](cloud-providers/netcup-1.0.0.zip?raw=true) |  |
 | [VDSina](cloud-providers/vdsina.md) | 1.0.0 | [ZIP](cloud-providers/vdsina-1.0.0.zip?raw=true) |  |
 
 ## Add-ons (1)

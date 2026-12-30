@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T21:30:31+00:00",
+  "generated_at": "2026-12-30T21:43:31+00:00",
   "packages": [
     {
       "slug": "sms_packages",
@@ -75,17 +75,17 @@
       "kind": "domain_providers",
       "name": "ATW Internet",
       "description": "Hungarian registrar for .hu and many other extensions. Availability, register, transfer, renew, nameservers, sync and price import. Each order creates an ATW invoice that is paid from your ATW credit. Registrations are for 1 year. The API has no EPP code, registrar lock or WHOIS privacy setting.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://atw.hu",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/atw-1.0.0.zip",
-      "sha256": "869d437c16c34ad1410887482ea2590f72c3d05da390003030f8ffb3035077e4",
-      "size": 14026,
-      "content": "c8306fc5a47c40954c038526417a40f89cc8a5e42e860b7a49a64d702cbe1be0",
-      "code": "721fe1fd2ef230ad539e4b9007f906da7159ca14d97630b5c1ed48242d4cb0d2",
-      "path": "domain-registrars/atw-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/atw-1.0.1.zip",
+      "sha256": "f4f06b682c6369e9d200b1d4e8845363a0ab98ff24ae498518e95a497d62e5c0",
+      "size": 14156,
+      "content": "e6a219cb213efefb0842bd22a13c969274fdd3a1f5d62e7c1f0fea00d9ce5336",
+      "code": "7b1021e7513bcf20bf0ad0ba437d898aab199ffaa4e00c04f76f71ef7b0e0ad4",
+      "path": "domain-registrars/atw-1.0.1.zip"
     },
     {
       "slug": "autodns",
@@ -1367,17 +1367,17 @@
       "kind": "providers",
       "name": "Hostealo",
       "description": "Sell and manage Hostealo VPS: automatic orders, power, reinstall, suspend and cancel through the Hostealo API.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://hostealo.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostealo-1.0.1.zip",
-      "sha256": "945cdf7f7e85ea68b4f7662277bbd3d1b9c44673ea7fe1e3dc12e31f24b41b8a",
-      "size": 109624,
-      "content": "7ca0cfa5dbc81c731edea8ea4dbaf11f4c68d6d25c1d0f3c658069e6d5949d07",
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostealo-1.0.2.zip",
+      "sha256": "d0dfc96dc973745b02228eaad64b191d1380252717d4e63d929cbb862f2a3d81",
+      "size": 10536,
+      "content": "dee8545be159a1ad13be5d79a4ab3a0c26fd8f910368a1aec77446c2333d673b",
       "code": "e4cce9fc98b1b56b59e36c56bb6566bf3c2f3532f42c4b6750f021788591a2b7",
-      "path": "cloud-providers/hostealo-1.0.1.zip"
+      "path": "cloud-providers/hostealo-1.0.2.zip"
     },
     {
       "slug": "hostkey",
@@ -1395,6 +1395,23 @@
       "content": "d85ef3b06f3734426111b41605c00eaa0f2312b1243853ae323d39d464df1daf",
       "code": "c44f25449e2b5ff04ebd68b9d0d6387c5f1ceffbfcdaf7394b1bb965efdc48e5",
       "path": "cloud-providers/hostkey-1.0.3.zip"
+    },
+    {
+      "slug": "netcup",
+      "kind": "providers",
+      "name": "netcup",
+      "description": "netcup VPS and root servers through the Server Control Panel (SCP) API. Servers are ordered at netcup and then assigned to clients here.",
+      "version": "1.0.0",
+      "website": "https://www.netcup.com",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/netcup-1.0.0.zip",
+      "sha256": "7e2cd6736bb3c1a9c3bee6d21c35d0cd034f9f75b4f6065e2148afc685880d22",
+      "size": 6216,
+      "content": "ca3bb616c7201292bdacb4ed7a4d30e52abd8b025917086668beeb56cccb48c4",
+      "code": "ce7cf99ee5ef45c1058ae3896b4f2a966d31661dae5296a82e0ff8df927f6568",
+      "path": "cloud-providers/netcup-1.0.0.zip"
     },
     {
       "slug": "vdsina",
