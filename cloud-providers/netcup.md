@@ -4,7 +4,7 @@
 
 netcup VPS and root servers through the Server Control Panel (SCP) API. Servers are ordered at netcup and then assigned to clients here.
 
-**[Download version 1.0.0 (ZIP)](netcup-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](netcup-1.0.1.zip?raw=true)**
 
 - Website: https://www.netcup.com
 

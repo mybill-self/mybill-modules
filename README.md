@@ -141,7 +141,7 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [Datalix](cloud-providers/datalix.md) | 1.0.0 | [ZIP](cloud-providers/datalix-1.0.0.zip?raw=true) |  |
 | [Hostealo](cloud-providers/hostealo.md) | 1.0.2 | [ZIP](cloud-providers/hostealo-1.0.2.zip?raw=true) |  |
 | [Hostkey](cloud-providers/hostkey.md) | 1.0.3 | [ZIP](cloud-providers/hostkey-1.0.3.zip?raw=true) |  |
-| [netcup](cloud-providers/netcup.md) | 1.0.0 | [ZIP](cloud-providers/netcup-1.0.0.zip?raw=true) |  |
+| [netcup](cloud-providers/netcup.md) | 1.0.1 | [ZIP](cloud-providers/netcup-1.0.1.zip?raw=true) |  |
 | [VDSina](cloud-providers/vdsina.md) | 1.0.0 | [ZIP](cloud-providers/vdsina-1.0.0.zip?raw=true) |  |
 
 ## Add-ons (1)

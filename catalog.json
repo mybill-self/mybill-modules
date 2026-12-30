@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T21:43:31+00:00",
+  "generated_at": "2026-12-30T22:51:23+00:00",
   "packages": [
     {
       "slug": "sms_packages",
@@ -1401,17 +1401,17 @@
       "kind": "providers",
       "name": "netcup",
       "description": "netcup VPS and root servers through the Server Control Panel (SCP) API. Servers are ordered at netcup and then assigned to clients here.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://www.netcup.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/netcup-1.0.0.zip",
-      "sha256": "7e2cd6736bb3c1a9c3bee6d21c35d0cd034f9f75b4f6065e2148afc685880d22",
-      "size": 6216,
-      "content": "ca3bb616c7201292bdacb4ed7a4d30e52abd8b025917086668beeb56cccb48c4",
-      "code": "ce7cf99ee5ef45c1058ae3896b4f2a966d31661dae5296a82e0ff8df927f6568",
-      "path": "cloud-providers/netcup-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/netcup-1.0.1.zip",
+      "sha256": "816a16a0822735973bedb2b3da29adf05e1e3a35b5fb164caee85c29c57682c1",
+      "size": 7243,
+      "content": "4f3f0516a6ec07da0d259abed16985f18e93427c0b1580814d55054d4de910a9",
+      "code": "7d29140e68ff94173f60b6451fa549f1a7b95c15c1ba03e4e9e3d6ea2a108f1c",
+      "path": "cloud-providers/netcup-1.0.1.zip"
     },
     {
       "slug": "vdsina",
