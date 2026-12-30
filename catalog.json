@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T07:22:29+00:00",
+  "generated_at": "2026-12-30T14:22:56+00:00",
   "packages": [
     {
       "slug": "sms_packages",
@@ -126,17 +126,17 @@
       "kind": "domain_providers",
       "name": "Cloudflare Registrar",
       "description": "Register and transfer domains at cost through your Cloudflare account. Availability, register, transfer and sync. Domains always use Cloudflare nameservers. The API cannot renew domains, so renewals are left for staff to place in the Cloudflare dashboard. Orders are charged to the default payment method of the Cloudflare account.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "website": "https://www.cloudflare.com/products/registrar/",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/cloudflare-1.0.0.zip",
-      "sha256": "c7151cac1b5b298be96857e95b50c21c32bd56d7375a769bfa32aa15d727cb27",
-      "size": 6076,
-      "content": "a1d9f98f4e9673949326bfb0211ad6f6a9c3667d9be420c4ec49ccc36e8e1035",
-      "code": "2361e7eb2962111b7b25bb47e2c945f6efafbaa8f675f486728b798b838c3c28",
-      "path": "domain-registrars/cloudflare-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/domain-registrars/cloudflare-1.0.1.zip",
+      "sha256": "5d2bbc5efd9eaf4e342659fb5e07f1516c894c34b3890d8db718e76bb13d71b5",
+      "size": 6137,
+      "content": "27ab484c95c4ae171cdaf7a6a49e09c63e340202951cbe5ada4bd5b637b11025",
+      "code": "6f3c4f93cbeb3a369dfd29a7be6383781e1aab840b12f34156748b6b00fb0514",
+      "path": "domain-registrars/cloudflare-1.0.1.zip"
     },
     {
       "slug": "connectreseller",
@@ -1384,17 +1384,17 @@
       "kind": "providers",
       "name": "Hostkey",
       "description": "Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "website": "https://hostkey.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.1.zip",
-      "sha256": "32c6277c971322897d12eb851a61214fac904b2fe3510212dcb082f863be1091",
-      "size": 18130,
-      "content": "eb8afffe2eb137e2612783eb30ce67bc10824ccd375f6ca7233fac9c5ea4decc",
-      "code": "0795bcee10e99dfb0af956e33cd492e7a339954f1f9f9b81d55f40675e4bcb1c",
-      "path": "cloud-providers/hostkey-1.0.1.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.2.zip",
+      "sha256": "3afe1cfd38a56c96c37f2f88e06b7fc14e3d817728ccf21868b38dc4771a4061",
+      "size": 18685,
+      "content": "f93bc9c992b58030d170689436a3d93e976a5ae230f5b137d77631375a0f46d3",
+      "code": "faefe3ab032479a20f15ea1d3724079ed3991552c65e26c6790f863a21f512fc",
+      "path": "cloud-providers/hostkey-1.0.2.zip"
     },
     {
       "slug": "vdsina",

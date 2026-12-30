@@ -4,7 +4,7 @@
 
 Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.
 
-**[Download version 1.0.1 (ZIP)](hostkey-1.0.1.zip?raw=true)**
+**[Download version 1.0.2 (ZIP)](hostkey-1.0.2.zip?raw=true)**
 
 - Website: https://hostkey.com
 

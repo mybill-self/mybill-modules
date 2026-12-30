@@ -4,7 +4,7 @@
 
 Register and transfer domains at cost through your Cloudflare account. Availability, register, transfer and sync. Domains always use Cloudflare nameservers. The API cannot renew domains, so renewals are left for staff to place in the Cloudflare dashboard. Orders are charged to the default payment method of the Cloudflare account.
 
-**[Download version 1.0.0 (ZIP)](cloudflare-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](cloudflare-1.0.1.zip?raw=true)**
 
 - Website: https://www.cloudflare.com/products/registrar/
 
@@ -28,8 +28,8 @@ Register and transfer domains at cost through your Cloudflare account. Availabil
 | Account ID | text | Yes |
 | API Token | password | Yes |
 
-- **Account ID**: 32 characters. You find it in the Cloudflare dashboard under Account home.
-- **API Token**: Cloudflare dashboard → Manage Account → API Tokens. Give it the Registrar Domains Admin permission. For Test Mode it needs Registrar Sandbox Domains Admin. Before the first order, add a payment method and accept the registration agreement in the dashboard.
+- **Account ID**: 32 characters. In the Cloudflare dashboard press Ctrl + K (Cmd + K on a Mac), type Copy account ID and press Enter.
+- **API Token**: Cloudflare dashboard → Manage Account → API Tokens → Create Token → Create Custom Token. Under Permissions choose Account, then Registrar Domains, then Admin. No other permission is needed. For Test Mode choose Registrar Sandbox Domains instead. Before the first order, add a payment method and accept the registration agreement in the dashboard.
 
 ## Requirements
 
