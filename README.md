@@ -103,13 +103,14 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 | [WBeen](domain-registrars/wbeen.md) | 1.0.0 | [ZIP](domain-registrars/wbeen-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-wbeen) |
 | [WebHosting\|4U](domain-registrars/webhosting4u.md) | 1.0.0 | [ZIP](domain-registrars/webhosting4u-1.0.0.zip?raw=true) |  |
 
-## Server modules (24)
+## Server modules (25)
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
 | [adminbolt](server-modules/adminbolt.md) | 1.0.0 | [ZIP](server-modules/adminbolt-1.0.0.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-adminbolt) |
 | [Amazon Route 53 DNS](server-modules/route53_dns.md) | 1.0.0 | [ZIP](server-modules/route53_dns-1.0.0.zip?raw=true) |  |
 | [AzuraCast](server-modules/azuracast.md) | 1.0.0 | [ZIP](server-modules/azuracast-1.0.0.zip?raw=true) |  |
+| [BHPanel](server-modules/bhpanel.md) | 1.0.0 | [ZIP](server-modules/bhpanel-1.0.0.zip?raw=true) |  |
 | [Bunny DNS](server-modules/bunny_dns.md) | 1.0.0 | [ZIP](server-modules/bunny_dns-1.0.0.zip?raw=true) |  |
 | [ClouDNS](server-modules/cloudns.md) | 1.0.0 | [ZIP](server-modules/cloudns-1.0.0.zip?raw=true) |  |
 | [CloudPanel](server-modules/cloudpanel.md) | 1.0.1 | [ZIP](server-modules/cloudpanel-1.0.1.zip?raw=true) | [Repo](https://github.com/mybill-self/mybill-cloudpanel) |

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T16:31:30+00:00",
+  "generated_at": "2026-12-30T21:30:31+00:00",
   "packages": [
     {
       "slug": "sms_packages",
@@ -1446,6 +1446,23 @@
       "content": "b8a3b5038c8f49a822724d06e0e95d2c54c95f5a656c90f2e04c74d5102d657a",
       "code": "b8a3b5038c8f49a822724d06e0e95d2c54c95f5a656c90f2e04c74d5102d657a",
       "path": "server-modules/azuracast-1.0.0.zip"
+    },
+    {
+      "slug": "bhpanel",
+      "kind": "servers",
+      "name": "BHPanel",
+      "description": "Sell hosting on your BHPanel servers, with plan changes, usage and one-click login for clients.",
+      "version": "1.0.0",
+      "website": "https://bhpanel.net",
+      "min_mybill": "1.0.64",
+      "requires_php": "8.3",
+      "requires_ext": [],
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/server-modules/bhpanel-1.0.0.zip",
+      "sha256": "ef9c8bc288549e2229765097b16ceb1acce160cc246756caaa07f2664b46bafc",
+      "size": 9254,
+      "content": "5bf75f1acbd6767e13948722c9070ba0f15627c5ab3325eb57c523700a21d242",
+      "code": "892414357e4d11dffb7a481618da7df2f739b1d26fd54c29e5e691d4108b43de",
+      "path": "server-modules/bhpanel-1.0.0.zip"
     },
     {
       "slug": "bunny_dns",
