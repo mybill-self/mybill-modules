@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T14:22:56+00:00",
+  "generated_at": "2026-12-30T16:31:30+00:00",
   "packages": [
     {
       "slug": "sms_packages",
@@ -1383,18 +1383,18 @@
       "slug": "hostkey",
       "kind": "providers",
       "name": "Hostkey",
-      "description": "Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.",
-      "version": "1.0.2",
+      "description": "Sell and manage Hostkey VPS in 12 countries and S3 object storage: automatic orders, power, reinstall and cancel through the Hostkey API.",
+      "version": "1.0.3",
       "website": "https://hostkey.com",
       "min_mybill": "1.0.64",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.2.zip",
-      "sha256": "3afe1cfd38a56c96c37f2f88e06b7fc14e3d817728ccf21868b38dc4771a4061",
-      "size": 18685,
-      "content": "f93bc9c992b58030d170689436a3d93e976a5ae230f5b137d77631375a0f46d3",
-      "code": "faefe3ab032479a20f15ea1d3724079ed3991552c65e26c6790f863a21f512fc",
-      "path": "cloud-providers/hostkey-1.0.2.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/cloud-providers/hostkey-1.0.3.zip",
+      "sha256": "a49e1f267bd5e5c9a47019fbf5a33488325c251c398fc7e84c48cefb1f54b4ad",
+      "size": 22228,
+      "content": "d85ef3b06f3734426111b41605c00eaa0f2312b1243853ae323d39d464df1daf",
+      "code": "c44f25449e2b5ff04ebd68b9d0d6387c5f1ceffbfcdaf7394b1bb965efdc48e5",
+      "path": "cloud-providers/hostkey-1.0.3.zip"
     },
     {
       "slug": "vdsina",

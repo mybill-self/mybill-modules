@@ -2,9 +2,9 @@
 
 <img src="hostkey.svg" alt="Hostkey logo" height="48">
 
-Sell and manage Hostkey VPS in 12 countries: automatic orders, power, reinstall, suspend and cancel through the Hostkey API.
+Sell and manage Hostkey VPS in 12 countries and S3 object storage: automatic orders, power, reinstall and cancel through the Hostkey API.
 
-**[Download version 1.0.2 (ZIP)](hostkey-1.0.2.zip?raw=true)**
+**[Download version 1.0.3 (ZIP)](hostkey-1.0.3.zip?raw=true)**
 
 - Website: https://hostkey.com
 
