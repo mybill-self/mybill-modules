@@ -2,9 +2,9 @@
 
 <img src="sms_packages.svg" alt="SMS Packages logo" height="48">
 
-Sell SMS packages to your customers. They pay from their account balance and send their own messages from the client area.
+Sell SMS packages or single SMS with a price for each country. Customers pay from their account balance and send their own messages from the client area.
 
-**[Download version 1.0.0 (ZIP)](sms_packages-1.0.0.zip?raw=true)**
+**[Download version 1.0.1 (ZIP)](sms_packages-1.0.1.zip?raw=true)**
 
 - Website: https://mybill.com.bd
 

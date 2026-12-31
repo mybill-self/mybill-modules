@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T22:51:23+00:00",
+  "generated_at": "2026-12-31T10:38:24+00:00",
   "packages": [
     {
       "slug": "sms_packages",
       "kind": "addons",
       "name": "SMS Packages",
-      "description": "Sell SMS packages to your customers. They pay from their account balance and send their own messages from the client area.",
-      "version": "1.0.0",
+      "description": "Sell SMS packages or single SMS with a price for each country. Customers pay from their account balance and send their own messages from the client area.",
+      "version": "1.0.1",
       "website": "https://mybill.com.bd",
       "min_mybill": "1.0.65",
       "requires_php": "8.3",
       "requires_ext": [],
-      "url": "https://github.com/mybill-self/mybill-modules/raw/main/addons/sms_packages-1.0.0.zip",
-      "sha256": "bf017a741874a963e7f27685f2a8eca4076da17d31ff3d0ec63483470b672519",
-      "size": 10314,
-      "content": "e5a632c9113210394d402a252549d60a4bf5f8c6c050ea8e9906577775ae416e",
-      "code": "171cecdf9a40f8802c9a26a758e80593fb0e60469365ad052d5a91dd7e893af6",
-      "path": "addons/sms_packages-1.0.0.zip"
+      "url": "https://github.com/mybill-self/mybill-modules/raw/main/addons/sms_packages-1.0.1.zip",
+      "sha256": "0ea481eda2c490e099e05d345e9ef61ced146020dd90ac3b0d237fd90bcf9d81",
+      "size": 22214,
+      "content": "88588ae5a43a87893b3b49b3794eb82a6356c887de10a77f879bb81137755e70",
+      "code": "d72ccbbcd476a4484d406cf5727aa7764c80e8c5cf42b30902aa99cc6d471a58",
+      "path": "addons/sms_packages-1.0.1.zip"
     },
     {
       "slug": "aeza",

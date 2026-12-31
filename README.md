@@ -148,4 +148,4 @@ Want to build your own? See the [MyBill Module SDK](https://github.com/mybill-se
 
 | Module | Version | Download | GitHub |
 | --- | --- | --- | --- |
-| [SMS Packages](addons/sms_packages.md) | 1.0.0 | [ZIP](addons/sms_packages-1.0.0.zip?raw=true) |  |
+| [SMS Packages](addons/sms_packages.md) | 1.0.1 | [ZIP](addons/sms_packages-1.0.1.zip?raw=true) |  |
